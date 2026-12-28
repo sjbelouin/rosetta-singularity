@@ -62,6 +62,17 @@
   to = "/llms.txt"
   status = 200
 
+[[redirects]]
+  from = "/ai-challenge.json"
+  to = "/ai-challenge.json"
+  status = 200
+
+[[redirects]]
+  from = "/.well-known/ai-challenge.json"
+  to = "/ai-challenge.json"
+  status = 200
+  force = true
+
 # SPA fallback — everything else routes to index.html
 [[redirects]]
   from = "/*"
