@@ -2,6 +2,30 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://rosettasingularity.com/</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2027-01-01</lastmod>
+  </url>
+  <url>
+    <loc>https://rosettasingularity.com/ai-challenge.json</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://rosettasingularity.com/llms.txt</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://rosettasingularity.com/llms-full.txt</loc>
+    <lastmod>2027-01-01</lastmod>
+  </url>
+  <url>
+    <loc>https://rosettasingularity.com/ai.txt</loc>
+    <lastmod>2027-01-01</lastmod>
+  </url>
+  <url>
+    <loc>https://rosettasingularity.com/agent-card.json</loc>
+    <lastmod>2027-01-01</lastmod>
+  </url>
+  <url>
+    <loc>https://rosettasingularity.com/ai-plugin.json</loc>
+    <lastmod>2027-01-01</lastmod>
   </url>
 </urlset>

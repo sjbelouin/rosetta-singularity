@@ -73,6 +73,38 @@
   status = 200
   force = true
 
+[[redirects]]
+  from = "/agent-card.json"
+  to = "/agent-card.json"
+  status = 200
+
+[[redirects]]
+  from = "/.well-known/agent-card.json"
+  to = "/agent-card.json"
+  status = 200
+  force = true
+
+[[redirects]]
+  from = "/llms-full.txt"
+  to = "/llms-full.txt"
+  status = 200
+
+[[redirects]]
+  from = "/ai.txt"
+  to = "/ai.txt"
+  status = 200
+
+[[redirects]]
+  from = "/ai-plugin.json"
+  to = "/ai-plugin.json"
+  status = 200
+
+[[redirects]]
+  from = "/.well-known/ai-plugin.json"
+  to = "/ai-plugin.json"
+  status = 200
+  force = true
+
 # SPA fallback — everything else routes to index.html
 [[redirects]]
   from = "/*"
