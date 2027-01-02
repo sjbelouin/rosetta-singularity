@@ -13,6 +13,13 @@
       "contentType": "application/json"
     },
     {
+      "type": "scientific-challenge-html",
+      "name": "The Rosetta Singularity Challenge (HTML)",
+      "description": "Semantic HTML version of the full scientific challenge, designed for browser-based AI agents and readability parsers that require text/html content type.",
+      "url": "https://rosettasingularity.com/challenge",
+      "contentType": "text/html"
+    },
+    {
       "type": "llms-txt",
       "name": "LLM Context File",
       "description": "Human- and machine-readable context file for large language models, containing the complete framework, equation, six Conditions, and the scientific challenge.",

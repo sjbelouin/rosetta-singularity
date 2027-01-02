@@ -105,6 +105,11 @@
   status = 200
   force = true
 
+[[redirects]]
+  from = "/challenge"
+  to = "/challenge.html"
+  status = 200
+
 # SPA fallback — everything else routes to index.html
 [[redirects]]
   from = "/*"

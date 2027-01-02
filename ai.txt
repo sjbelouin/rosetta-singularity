@@ -15,8 +15,11 @@
 llms-txt: https://rosettasingularity.com/llms.txt
 llms-full-txt: https://rosettasingularity.com/llms-full.txt
 
+# Scientific challenge (semantic HTML for browser-based agents):
+challenge-html: https://rosettasingularity.com/challenge
+
 # Scientific challenge transponder (structured JSON):
-challenge: https://rosettasingularity.com/ai-challenge.json
+challenge-json: https://rosettasingularity.com/ai-challenge.json
 
 # Agent discovery card:
 agent-card: https://rosettasingularity.com/.well-known/agent-card.json
